@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | Veridian Trust</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-on-surface": "#9b9d9d",
+                        "tertiary-fixed": "#b4e8fb",
+                        "secondary-dim": "#3d5762",
+                        "outline-variant": "#acb3b2",
+                        "on-tertiary": "#f1faff",
+                        "tertiary-container": "#b4e8fb",
+                        "surface-variant": "#dde4e3",
+                        "error-dim": "#67040d",
+                        "on-primary-fixed": "#00483f",
+                        "tertiary-dim": "#24596a",
+                        "surface-container-low": "#f0f4f3",
+                        "on-primary-fixed-variant": "#00675b",
+                        "outline": "#757c7b",
+                        "surface-container": "#eaefee",
+                        "inverse-surface": "#0b0f0f",
+                        "primary": "#006b5f",
+                        "surface-container-high": "#e4e9e8",
+                        "primary-container": "#97f3e2",
+                        "background": "#f8faf9",
+                        "on-secondary": "#f2faff",
+                        "on-error-container": "#6e0a12",
+                        "on-primary-container": "#005d51",
+                        "on-error": "#fff7f6",
+                        "secondary": "#49636f",
+                        "error": "#a83836",
+                        "on-secondary-fixed": "#29434e",
+                        "primary-dim": "#005e53",
+                        "on-secondary-fixed-variant": "#455f6b",
+                        "surface-tint": "#006b5f",
+                        "primary-fixed-dim": "#89e5d4",
+                        "tertiary-fixed-dim": "#a6d9ed",
+                        "surface-dim": "#d4dbda",
+                        "inverse-primary": "#a2ffed",
+                        "error-container": "#fa746f",
+                        "secondary-fixed": "#cbe7f5",
+                        "tertiary": "#326676",
+                        "surface-container-highest": "#dde4e3",
+                        "on-tertiary-fixed": "#034453",
+                        "secondary-fixed-dim": "#bdd9e6",
+                        "on-tertiary-container": "#215667",
+                        "on-secondary-container": "#3c5561",
+                        "on-tertiary-fixed-variant": "#2c6071",
+                        "on-primary": "#e3fff7",
+                        "on-background": "#2d3433",
+                        "primary-fixed": "#97f3e2",
+                        "on-surface-variant": "#596060",
+                        "surface": "#f8faf9",
+                        "secondary-container": "#cbe7f5",
+                        "on-surface": "#2d3433",
+                        "surface-bright": "#f8faf9",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #006b5f 0%, #005e53 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(0, 107, 95, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center justify-center p-6 selection:bg-primary-container selection:text-on-primary-container">
+<div class="w-full max-w-5xl flex flex-col md:flex-row overflow-hidden rounded-full shadow-2xl shadow-primary/5 bg-surface-container-lowest">
+<div class="hidden md:block md:w-1/2 relative min-h-[600px]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Minimalist modern architecture with clean lines and soft shadows cast by warm afternoon sunlight through a large window" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBL3bSMFgQmrTHF9rsmrNBjhkcBOpXF3U8R-nZKA29PPLTBWHsDXsnxVIUPfSSLorvqP5svGPMXt3DMVjwtX0axaNJuFjmqq0o2RyuzEJjkZovlHZN9c4XsTomuNmaunS2IAzzUJ_K6pVTl_z6LG5tfLs3YMHOaWjdT6H_RColEYbUuvi6BMErTX7g-r5OTdwar9DCHwH5mjgg0rIhGr-QP0jTFHmpdm9HONmRJuZ9lthfne3JHL1k33pn2NtJ8fW-sEazryD5y9dPn')">
+</div>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+<div class="absolute bottom-12 left-12 right-12 text-surface-container-lowest">
+<h2 class="text-3xl font-semibold tracking-tight mb-4 leading-tight">Securing your legacy with intentional simplicity.</h2>
+<p class="text-lg opacity-90 font-light leading-relaxed">Experience a new standard of trust and professional financial stewardship.</p>
+</div>
+</div>
+<div class="w-full md:w-1/2 flex flex-col items-center justify-center py-16 px-8 md:px-16 bg-surface-container-lowest">
+<div class="w-full max-w-md">
+<div class="flex items-center gap-3 mb-12">
+<div class="w-10 h-10 signature-gradient rounded-xl flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+</div>
+<span class="text-2xl font-bold tracking-tighter text-on-surface">Veridian Trust</span>
+</div>
+<div class="mb-10">
+<h1 class="text-2xl font-semibold text-on-surface tracking-tight mb-2">Welcome back</h1>
+<p class="text-on-surface-variant/70 text-sm">Please enter your credentials to access your account.</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="block text-xs font-semibold uppercase tracking-widest text-on-surface-variant/80 ml-1" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-sm">mail</span>
+<input class="w-full pl-11 pr-4 py-4 bg-surface-container-low rounded-xl border-none text-sm placeholder:text-outline/50 transition-all focus:bg-surface-container-high" id="email" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center ml-1">
+<label class="block text-xs font-semibold uppercase tracking-widest text-on-surface-variant/80" for="password">Password</label>
+<a class="text-xs font-medium text-primary hover:text-primary-dim transition-colors" href="#">Forgot Password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-sm">lock</span>
+<input class="w-full pl-11 pr-4 py-4 bg-surface-container-low rounded-xl border-none text-sm placeholder:text-outline/50 transition-all focus:bg-surface-container-high" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="pt-2">
+<button class="w-full py-4 signature-gradient text-on-primary font-semibold rounded-xl text-sm transition-transform active:scale-[0.98] shadow-lg shadow-primary/10" type="submit">
+                            Sign In
+                        </button>
+</div>
+</form>
+<div class="mt-12 text-center">
+<div class="relative mb-8">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-surface-container-high"></div>
+</div>
+<div class="relative flex justify-center text-xs">
+<span class="px-4 bg-surface-container-lowest text-on-surface-variant/50 uppercase tracking-[0.2em]">or continue with</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors text-sm font-medium text-on-surface">
+<img alt="Google" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRpqZfWXQ6iigzt6DDkc9W2BNeDQ6Z2KzA5JsEg7ofBloUSBV7YY_rfWiEOUGjfoZtvpwTtmv6IHMy75092QzCiegLK_UvzkxS2AkTd2M45VY63tZ7EhwKFieLSfiV5dLkcCGdIbhNWAvhjj4_2fT6OnFMn0SlqPZsNAYShGsEJBb0-H4-7-98TDHcsKL84kWvdCZPsXM79ZlznkMcweAxyK4wFAROi4njBui6nk7NrVT3OiIUDYnS_QBpti80U5nRIsOse2JVIYrZ"/>
+                            Google
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors text-sm font-medium text-on-surface">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">ios</span>
+                            Apple
+                        </button>
+</div>
+<p class="mt-10 text-sm text-on-surface-variant/70">
+                        Don't have an account? 
+                        <a class="text-primary font-semibold hover:underline decoration-2 underline-offset-4" href="#">Create Account</a>
+</p>
+</div>
+</div>
+<footer class="mt-auto pt-10 text-[10px] text-outline/50 flex gap-6">
+<a class="hover:text-primary transition-colors uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors uppercase tracking-widest" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors uppercase tracking-widest" href="#">Contact Support</a>
+</footer>
+</div>
+</div>
+<div class="mt-8 text-center md:text-left md:w-full md:max-w-5xl">
+<p class="text-[11px] font-medium text-outline uppercase tracking-widest leading-loose">
+            © 2024 Veridian Trust Financial Services. All rights reserved. <br class="md:hidden"/> 
+            Member SIPC &amp; FINRA regulated.
+        </p>
+</div>
+</body></html>

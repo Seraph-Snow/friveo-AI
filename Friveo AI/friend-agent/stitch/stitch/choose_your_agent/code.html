@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serene Concierge - Select Your Guide</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#9b9d9d",
+              "tertiary-fixed": "#b4e8fb",
+              "secondary-dim": "#3d5762",
+              "outline-variant": "#acb3b2",
+              "on-tertiary": "#f1faff",
+              "tertiary-container": "#b4e8fb",
+              "surface-variant": "#dde4e3",
+              "error-dim": "#67040d",
+              "on-primary-fixed": "#00483f",
+              "tertiary-dim": "#24596a",
+              "surface-container-low": "#f0f4f3",
+              "on-primary-fixed-variant": "#00675b",
+              "outline": "#757c7b",
+              "surface-container": "#eaefee",
+              "inverse-surface": "#0b0f0f",
+              "primary": "#006b5f",
+              "surface-container-high": "#e4e9e8",
+              "primary-container": "#97f3e2",
+              "background": "#f8faf9",
+              "on-secondary": "#f2faff",
+              "on-error-container": "#6e0a12",
+              "on-primary-container": "#005d51",
+              "on-error": "#fff7f6",
+              "secondary": "#49636f",
+              "error": "#a83836",
+              "on-secondary-fixed": "#29434e",
+              "primary-dim": "#005e53",
+              "on-secondary-fixed-variant": "#455f6b",
+              "surface-tint": "#006b5f",
+              "primary-fixed-dim": "#89e5d4",
+              "tertiary-fixed-dim": "#a6d9ed",
+              "surface-dim": "#d4dbda",
+              "inverse-primary": "#a2ffed",
+              "error-container": "#fa746f",
+              "secondary-fixed": "#cbe7f5",
+              "tertiary": "#326676",
+              "surface-container-highest": "#dde4e3",
+              "on-tertiary-fixed": "#034453",
+              "secondary-fixed-dim": "#bdd9e6",
+              "on-tertiary-container": "#215667",
+              "on-secondary-container": "#3c5561",
+              "on-tertiary-fixed-variant": "#2c6071",
+              "on-primary": "#e3fff7",
+              "on-background": "#2d3433",
+              "primary-fixed": "#97f3e2",
+              "on-surface-variant": "#596060",
+              "surface": "#f8faf9",
+              "secondary-container": "#cbe7f5",
+              "on-surface": "#2d3433",
+              "surface-bright": "#f8faf9",
+              "surface-container-lowest": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .bg-primary-gradient {
+            background: linear-gradient(135deg, #006b5f 0%, #005e53 100%);
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-header no-border shadow-[0_1px_10px_rgba(0,105,92,0.03)] flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-teal-700 cursor-pointer active:scale-95 duration-200">menu</span>
+<h1 class="text-xl font-semibold tracking-tighter text-teal-800 font-headline">Serene Concierge</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-primary/10">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a professional woman with a calm expression against a soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEJh65Smk-6hrsowesKfB5cJCS9itMFYj7c3dDpModll2u5e7uwimSHji34MZNOd80LcBLF6Xqr9q9nVkK3pv62ZzpEJlu3txxHXMa2TU8q27d3YNvei3RjLaR3PJ45s-FyRpV4oGKoAUGqADFcMQxVij4VORiZNq2R7HAMoo_9TPXgsBnWljtaHvlXLEBU2clsHpDlGfmANcLtU9MtRFPLgxZq37SD_-nEue6PVynSKWQFr8AeqlLiaIGUGgoGq_8HgbmUErFrqCT"/>
+</div>
+</header>
+<main class="min-h-screen pt-28 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-16 text-center">
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mb-4">Choose Your Companion</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto text-lg leading-relaxed">
+                Select the specialized AI agent that best aligns with your current journey. Your guide will adapt to your needs, tone, and goals.
+            </p>
+</section>
+<!-- Agent Selection Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+<!-- The Wellness Coach (Large Featured Card) -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container-lowest rounded-full p-1 shadow-[0_12px_40px_rgba(0,107,95,0.06)] hover:translate-y-[-4px] transition-all duration-300">
+<div class="flex flex-col md:flex-row h-full">
+<div class="md:w-1/2 relative h-64 md:h-auto overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700" data-alt="A peaceful yoga studio interior with soft sunlight streaming through large windows and a single yoga mat on a clean wooden floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5iCsEI1Vy_AscKsC0tghkrciMFi45tg-st5J-cY4ehh2OtgTC76B1ju7w7XEn7NyovlzhgDhioyvxc2blzG7fahSeYkyX4BfJIXQ8Sar1uaM9B8rdwV1ft520aSMeXKDZLbkVuf4DlWsOq1ivzJ9JUJWWH1YxO1biyos3T01YBlXUeRBN2aj68goelWwfEBPe-_UrB4W_xIFeUuNwWRBUwWlFGY3gFnfj1Z0iWMP_3gJCaSw2KObku6I-DBV-KlDn7DxV9OcAwdf"/>
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-surface-container-lowest hidden md:block"></div>
+</div>
+<div class="md:w-1/2 p-10 flex flex-col justify-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container text-[10px] font-bold uppercase tracking-widest mb-6 w-fit">
+                            Focus: Vitality
+                        </div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">spa</span>
+<h3 class="text-2xl font-bold tracking-tight text-on-surface">The Wellness Coach</h3>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                            A dedicated partner for your physical and mental health. Specializing in fitness tracking, nutritional guidance, and mindful meditation practices.
+                        </p>
+<button class="bg-primary-gradient text-on-primary px-8 py-4 rounded-full font-semibold flex items-center justify-center gap-3 hover:scale-[1.02] active:scale-95 transition-all duration-300 w-full md:w-fit">
+                            Select Wellness Coach
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- The Mentor -->
+<div class="md:col-span-4 flex flex-col bg-surface-container-lowest rounded-full p-8 shadow-[0_12px_40px_rgba(0,107,95,0.06)] hover:translate-y-[-4px] transition-all duration-300 group">
+<div class="mb-8 overflow-hidden rounded-full h-48 bg-surface-container">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700" data-alt="Modern high-end office space with sleek furniture and large windows overlooking a city skyline at twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4snrfv0F4HdkdIGQzGUQ6iVGlMjGEik6rdJWqTxZlmTDOfzCzOb-Uu8txRjzqlYTpDA3Srf--EZgDEj8SOl7Vy4H3LH_38k9fcDgqr-OAIZG-ZTIH6pQ3T42iv5pmgwjTG4tyTO_hVq53j6at92uRSCzqswihKaWHtb_nfz63bNyKdQaaKWeatGshffcb-XWcEXI2pKRQGQTJ6tAvUolBcZyygYBlCdrTt6Jx-MsTqGall5FoZAgXHsFgp590o9qZJky1q2L1BdIH"/>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h3 class="text-xl font-bold tracking-tight">The Mentor</h3>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-8 flex-grow">
+                    Focused on career growth and strategic thinking. Ideal for professional development, skill acquisition, and high-performance goal setting.
+                </p>
+<button class="w-full py-4 rounded-full border border-outline-variant/30 text-primary font-bold hover:bg-teal-50/50 transition-colors">
+                    Explore Mentor
+                </button>
+</div>
+<!-- The Friend -->
+<div class="md:col-span-4 flex flex-col bg-surface-container-lowest rounded-full p-8 shadow-[0_12px_40px_rgba(0,107,95,0.06)] hover:translate-y-[-4px] transition-all duration-300 group">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<h3 class="text-xl font-bold tracking-tight">The Friend</h3>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                    Casual, empathetic, and always ready to listen. Your go-to for daily reflection, casual conversation, and emotional support.
+                </p>
+<div class="mb-8 overflow-hidden rounded-full h-48 bg-surface-container">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700" data-alt="Overhead view of a cozy coffee shop table with two lattes and a small green plant in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwC7caMg6lh4DcBOGRn74VuQ2HfC1e01xVFxl-1xK2lnxnx8hEeR2Oj_sP3Ns-TU1FDYmmDu_FtD3DJDU7ewl5WUGqp_cUKEHlN6XAI70WLNGJ1ie-MYr6jKsiN8M_csMyyUl2vP8vn6TehVTrEbk8PQHB2AZCiPpmhUUXyOV08NZHLCX51EbWEHHzIowoOokq4-tgydT9r2I3fj8d6l9eYPyi8kp0rrpUTQbDPn2Rq2xYDKodKcjC_uUYcUCzttGYaAVH9Tsdbxms"/>
+</div>
+<button class="w-full py-4 rounded-full border border-outline-variant/30 text-primary font-bold hover:bg-teal-50/50 transition-colors">
+                    Connect as Friend
+                </button>
+</div>
+<!-- Personalized Selection (Placeholder for interactive state) -->
+<div class="md:col-span-8 bg-surface-container-low rounded-full p-10 flex flex-col md:flex-row items-center gap-10">
+<div class="flex-1">
+<h4 class="text-2xl font-bold text-teal-900 mb-2">Not sure who to choose?</h4>
+<p class="text-on-surface-variant">Answer a few brief questions and we'll recommend the ideal guide for your current life phase.</p>
+</div>
+<button class="bg-surface-container-highest text-on-surface px-10 py-5 rounded-full font-bold shadow-sm hover:bg-white transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">quiz</span>
+                    Take Quick Quiz
+                </button>
+</div>
+</div>
+</main>
+<!-- NavigationDrawer (Suppressed based on Transactional/Focused Journey Rule) -->
+<!-- BottomNavBar (Suppressed based on focused Task Rule) -->
+<!-- Secondary Task-based Nav (Custom for selection flow) -->
+<footer class="fixed bottom-0 w-full z-40 px-6 py-6 bg-white/60 backdrop-blur-md">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<button class="text-on-surface-variant font-medium flex items-center gap-2 hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+                Back to Onboarding
+            </button>
+<div class="flex items-center gap-1">
+<div class="w-8 h-1 rounded-full bg-primary/20"></div>
+<div class="w-12 h-1 rounded-full bg-primary"></div>
+<div class="w-8 h-1 rounded-full bg-primary/20"></div>
+</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant opacity-50">
+                Step 2 of 3
+            </div>
+</div>
+</footer>
+</body></html>

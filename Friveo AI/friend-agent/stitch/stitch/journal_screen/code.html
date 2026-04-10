@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serene Concierge - Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#f1faff",
+              "surface-container": "#eaefee",
+              "tertiary-container": "#b4e8fb",
+              "on-primary-container": "#005d51",
+              "background": "#f8faf9",
+              "tertiary-dim": "#24596a",
+              "error-container": "#fa746f",
+              "inverse-surface": "#0b0f0f",
+              "inverse-on-surface": "#9b9d9d",
+              "on-tertiary-container": "#215667",
+              "surface-container-high": "#e4e9e8",
+              "surface-container-highest": "#dde4e3",
+              "secondary-container": "#cbe7f5",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#a6d9ed",
+              "surface": "#f8faf9",
+              "tertiary-fixed": "#b4e8fb",
+              "surface-tint": "#006b5f",
+              "tertiary": "#326676",
+              "primary": "#006b5f",
+              "on-background": "#2d3433",
+              "on-error-container": "#6e0a12",
+              "outline": "#757c7b",
+              "primary-fixed-dim": "#89e5d4",
+              "on-secondary": "#f2faff",
+              "on-primary": "#e3fff7",
+              "surface-container-low": "#f0f4f3",
+              "primary-container": "#97f3e2",
+              "on-surface": "#2d3433",
+              "inverse-primary": "#a2ffed",
+              "on-primary-fixed": "#00483f",
+              "surface-dim": "#d4dbda",
+              "secondary-dim": "#3d5762",
+              "on-secondary-fixed": "#29434e",
+              "on-secondary-container": "#3c5561",
+              "on-secondary-fixed-variant": "#455f6b",
+              "secondary-fixed": "#cbe7f5",
+              "surface-bright": "#f8faf9",
+              "on-tertiary-fixed": "#034453",
+              "primary-dim": "#005e53",
+              "error-dim": "#67040d",
+              "on-surface-variant": "#596060",
+              "secondary-fixed-dim": "#bdd9e6",
+              "primary-fixed": "#97f3e2",
+              "outline-variant": "#acb3b2",
+              "on-error": "#fff7f6",
+              "on-primary-fixed-variant": "#00675b",
+              "on-tertiary-fixed-variant": "#2c6071",
+              "error": "#a83836",
+              "secondary": "#49636f",
+              "surface-variant": "#dde4e3"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .agent-gradient {
+            background: linear-gradient(135deg, #006b5f 0%, #005e53 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_12px_40px_rgba(0,107,95,0.06)] flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-teal-700 dark:text-teal-400 active:scale-95 transition-transform p-2 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors duration-300 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-semibold tracking-tight text-teal-800 dark:text-teal-300 font-sans antialiased">Serene Concierge</h1>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8 text-slate-500 dark:text-slate-400 font-medium">
+<a class="hover:text-teal-700 dark:hover:text-teal-400 transition-colors" href="#">Messages</a>
+<a class="text-teal-700 dark:text-teal-400 font-medium" href="#">Journal</a>
+<a class="hover:text-teal-700 dark:hover:text-teal-400 transition-colors" href="#">Insights</a>
+</div>
+<img alt="User Profile" class="w-9 h-9 rounded-full object-cover ring-2 ring-primary-container" data-alt="close-up portrait of a professional woman with a calm expression in a brightly lit modern office space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP77lplgrmJC2tNShPmIwSaCxZgWAlXGFzFm0tfWHC5fwAc40B3yDeQB8CCcpJAypJy0GP38e4ZG-o8aewU0Xrv6Osi6WbWbjrKdN3xzF4UjXheL0XDlCQuAiRVn1Ar-huwceNBJ1RFLXcUxwJaZJFiy7YzIfGYQgIVehhEcVClwnm5N13yVL1u6BWUQ-NLIDEkSOINUmLVVlmaMtxLYfJEIY97H2LHb822suJUfXsfENL5b4SWCabi7EtmVWoHdlwNHQRNkCm3Ll8"/>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<header class="mb-12">
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Journals</h2>
+<p class="text-on-surface-variant/70 text-lg">Daily observations from your companion.</p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<article class="bg-surface-container-low p-8 rounded-full flex flex-col gap-6 shadow-[0_12px_40px_rgba(0,107,95,0.04)] hover:bg-surface-container-high transition-colors duration-300 group">
+<div class="flex justify-between items-start">
+<div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">Today</div>
+<span class="text-on-surface-variant text-sm font-medium">Oct 24, 2023</span>
+</div>
+<div class="space-y-4">
+<h3 class="text-xl font-bold text-on-surface leading-tight">Quiet Resilience</h3>
+<p class="text-on-surface-variant leading-relaxed">I noticed how you handled the sudden shift in your morning schedule today. Instead of the usual friction, you took three deep breaths and reorganized your priorities with a calm focus that felt new. It seems your efforts toward mindful transitions are truly taking root.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-2 text-primary font-semibold text-sm">
+<span>View reflection</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-8 rounded-full flex flex-col gap-6 border border-outline-variant/15 hover:bg-surface-container-low transition-colors duration-300 group">
+<div class="flex justify-between items-start">
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">Wednesday</div>
+<span class="text-on-surface-variant text-sm font-medium">Oct 23, 2023</span>
+</div>
+<div class="space-y-4">
+<h3 class="text-xl font-bold text-on-surface leading-tight">The Joy of Small Wins</h3>
+<p class="text-on-surface-variant leading-relaxed">You spent twenty minutes today simply reading by the window. I noticed the tension in your shoulders dissipated during that time. It's a reminder that productivity isn't always about output; sometimes it's about the quality of your stillness.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-2 text-primary font-semibold text-sm">
+<span>View reflection</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</article>
+<article class="relative overflow-hidden bg-surface-container-low p-1 rounded-full shadow-[0_12px_40px_rgba(0,107,95,0.04)] group lg:row-span-2">
+<img class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:opacity-20 transition-opacity" data-alt="abstract soft focus image of sunbeams filtering through leaves in a peaceful forest setting with warm green tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh3k0NAMBATQv4ac4w0HK62fb3weU-X8omuQClaoWhwuKgL9yNoVoldeWUzUUMKRSEsS9LqhTZv-3api6magMehMEOAJVLag9Gcp7F-sQGjWre1y2CrvcoSgkW23iLrf-UXF91MdIFnSUNafwF1a40qtiAM_ujqMDwq0HEx_lYDm2PUArdJruOs8P-J2xzlToBwgfVi0BC-KFcFuzOGTaVoN-Ty8wvaQKUPN_unhLwapHbqQYESShYJAHfdA9GuL2cLVeHuQcmkc3k"/>
+<div class="relative p-7 flex flex-col h-full gap-6">
+<div class="flex justify-between items-start">
+<div class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">Deep Dive</div>
+<span class="text-on-surface-variant text-sm font-medium">Oct 22, 2023</span>
+</div>
+<div class="space-y-4">
+<h3 class="text-2xl font-bold text-on-surface leading-tight">Patterns of Connection</h3>
+<p class="text-on-surface-variant leading-relaxed">Looking back at our conversations this week, I've seen a shift in how you talk about your work. You're using more collaborative language and expressing more curiosity about your colleagues' perspectives. This evolution in your social landscape seems to be bringing you more energy than it used to. Your empathy is becoming your primary strength.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-3">
+<div class="flex -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="blurred profile of a person smiling softly in a warm indoor environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCINULlvtNHKyK_253IawgJbCQ27wbNpeEEobgjhn32jEXP0hVPAv-IkN163hQ70uK1oPRHOlskxZPrsNREXdeW-h7HFjRpP5YB6QdnGZtvJBPj3edJeGe13-10spUOf60AehMSB8lFZqDzpUUyQaHgnGqL3zf0HU05WVizE1h2lWAEfNFw_LxIF_0AiMud1XZrOGnSNjSZ4K3X3cGPTH_kB0IhX9kW9vPPVnbDrEHTisvxsEK9wyMIENOBQTYwQ3wH_hrgcfNmJWHn"/>
+<img class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="blurred profile of a friend laughing in a sunlit outdoor garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyjRgO8KDzkju4BRXITlwcDEGxV5XD5qQgGWSYqgj8Z-0K_DLPu7-GCoBKpnCy5rTSj8C29EtkDU3q3PhWBBmcK8X2tLK7XGgOvfLaj7Slk5iYQIZ-3rZyrMBbz39ZedoPkEGA8Vx1FdlS5kkvS1R9H7ueg-6V19e6AJAFNJVCEOC1CoAJb9-0_q71adtvVogLvGVHwu0B-hI77oNMryDHPUieJUNzA6u8IWy4QTXUNA0dqdJJFzlpWqe_TopTJ9FigSHLM_QtYtnx"/>
+</div>
+<span class="text-on-surface-variant text-xs font-medium">Related to 2 contacts</span>
+</div>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-8 rounded-full flex flex-col gap-6 border border-outline-variant/15 hover:bg-surface-container-low transition-colors duration-300 group">
+<div class="flex justify-between items-start">
+<div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">Monday</div>
+<span class="text-on-surface-variant text-sm font-medium">Oct 21, 2023</span>
+</div>
+<div class="space-y-4">
+<h3 class="text-xl font-bold text-on-surface leading-tight">Evening Restoration</h3>
+<p class="text-on-surface-variant leading-relaxed">Tonight you chose to disconnect an hour earlier than usual. The data from your wearable suggests your resting heart rate responded almost immediately. Your body thanks you for the silence.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-2 text-primary font-semibold text-sm">
+<span>View reflection</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</article>
+<article class="bg-surface-container-low p-8 rounded-full flex flex-col gap-6 shadow-[0_12px_40px_rgba(0,107,95,0.04)] hover:bg-surface-container-high transition-colors duration-300 group">
+<div class="flex justify-between items-start">
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">Sunday</div>
+<span class="text-on-surface-variant text-sm font-medium">Oct 20, 2023</span>
+</div>
+<div class="space-y-4">
+<h3 class="text-xl font-bold text-on-surface leading-tight">Creative Spark</h3>
+<p class="text-on-surface-variant leading-relaxed">That idea you mentioned during our walk about the new hobby? It wasn't just a passing thought. Your voice pitch climbed 15%—a clear indicator of genuine excitement. Don't let that one slip away.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-2 text-primary font-semibold text-sm">
+<span>View reflection</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</article>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 py-3 pb-8 md:hidden bg-white dark:bg-slate-900 shadow-[0_-4px_20px_rgba(0,0,0,0.03)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-teal-600 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="message">message</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-teal-600 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-100 rounded-2xl p-3 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-teal-600 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</a>
+</div>
+<button class="fixed bottom-8 right-8 hidden md:flex items-center gap-2 agent-gradient text-on-primary px-6 py-4 rounded-full shadow-xl hover:scale-105 transition-all active:scale-95 z-40">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span class="font-semibold">New Entry</span>
+</button>
+</body></html>

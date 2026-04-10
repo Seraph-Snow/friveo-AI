@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serene Concierge | Personality Assessment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-on-surface": "#9b9d9d",
+                        "tertiary-fixed": "#b4e8fb",
+                        "secondary-dim": "#3d5762",
+                        "outline-variant": "#acb3b2",
+                        "on-tertiary": "#f1faff",
+                        "tertiary-container": "#b4e8fb",
+                        "surface-variant": "#dde4e3",
+                        "error-dim": "#67040d",
+                        "on-primary-fixed": "#00483f",
+                        "tertiary-dim": "#24596a",
+                        "surface-container-low": "#f0f4f3",
+                        "on-primary-fixed-variant": "#00675b",
+                        "outline": "#757c7b",
+                        "surface-container": "#eaefee",
+                        "inverse-surface": "#0b0f0f",
+                        "primary": "#006b5f",
+                        "surface-container-high": "#e4e9e8",
+                        "primary-container": "#97f3e2",
+                        "background": "#f8faf9",
+                        "on-secondary": "#f2faff",
+                        "on-error-container": "#6e0a12",
+                        "on-primary-container": "#005d51",
+                        "on-error": "#fff7f6",
+                        "secondary": "#49636f",
+                        "error": "#a83836",
+                        "on-secondary-fixed": "#29434e",
+                        "primary-dim": "#005e53",
+                        "on-secondary-fixed-variant": "#455f6b",
+                        "surface-tint": "#006b5f",
+                        "primary-fixed-dim": "#89e5d4",
+                        "tertiary-fixed-dim": "#a6d9ed",
+                        "surface-dim": "#d4dbda",
+                        "inverse-primary": "#a2ffed",
+                        "error-container": "#fa746f",
+                        "secondary-fixed": "#cbe7f5",
+                        "tertiary": "#326676",
+                        "surface-container-highest": "#dde4e3",
+                        "on-tertiary-fixed": "#034453",
+                        "secondary-fixed-dim": "#bdd9e6",
+                        "on-tertiary-container": "#215667",
+                        "on-secondary-container": "#3c5561",
+                        "on-tertiary-fixed-variant": "#2c6071",
+                        "on-primary": "#e3fff7",
+                        "on-background": "#2d3433",
+                        "primary-fixed": "#97f3e2",
+                        "on-surface-variant": "#596060",
+                        "surface": "#f8faf9",
+                        "secondary-container": "#cbe7f5",
+                        "on-surface": "#2d3433",
+                        "surface-bright": "#f8faf9",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8faf9;
+            color: #2d3433;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #006b5f 0%, #005e53 100%);
+        }
+        .likert-node:hover {
+            transform: scale(1.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl no-border shadow-[0_1px_10px_rgba(0,105,92,0.03)] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-teal-700 cursor-pointer active:scale-95 duration-200">menu</span>
+<h1 class="text-xl font-semibold tracking-tighter text-teal-800 dark:text-teal-200">Serene Concierge</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-sm font-medium text-slate-500">Step 12 of 50</span>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img alt="User Profile" data-alt="professional portrait of a calm person in soft daylight with a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwkr8ZIusAjIZN6sHYCRwCHex-8aV3Vz6NeIaeabboLGRq7M-o9C3GHl3H3YyJwgQWSIiDTLARUDZ5OFoCUdL2yex_HNaj5IcKvRhkETFpmc1tocwxohLDBjIkAdxtgeBFyeqRiVapVRy0wnw_4-K4Fq3ouzqErIXomxFhxlpySvz-svy_Y6EoRWBXnsFxLfxtiCTu8hr1bkR8HJHRED5-Oqj0TROB_Dtt0sh0GIcOO-yvQVJxy8tWwRm7xK1Ac3L4q-bHUilVkgVJ"/>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-24 pb-32 px-6 flex flex-col items-center max-w-3xl mx-auto w-full">
+<div class="w-full mb-12">
+<div class="flex justify-between items-end mb-3">
+<span class="text-sm font-label tracking-widest uppercase text-on-surface-variant/70">Progress</span>
+<span class="text-sm font-bold text-primary">24%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary transition-all duration-500 ease-out" style="width: 24%"></div>
+</div>
+</div>
+<section class="w-full flex flex-col items-center space-y-16 py-8">
+<div class="text-center space-y-6">
+<span class="px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-[11px] font-bold tracking-widest uppercase">Openness to Experience</span>
+<h2 class="text-3xl md:text-4xl font-headline font-semibold text-on-surface tracking-tight leading-tight max-w-xl">
+                    I see myself as someone who is sophisticated in art, music, or literature.
+                </h2>
+</div>
+<div class="w-full max-w-2xl">
+<div class="flex justify-between items-center relative py-12">
+<div class="absolute top-1/2 left-0 w-full h-px bg-outline-variant/20 -translate-y-1/2 -z-10"></div>
+<div class="flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full border-2 border-outline-variant/30 flex items-center justify-center bg-surface-container-lowest transition-all hover:border-primary hover:bg-primary-container group-active:scale-95">
+<div class="w-3 h-3 rounded-full bg-outline-variant/40 group-hover:bg-primary"></div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant opacity-60 group-hover:opacity-100">Strongly Disagree</span>
+</div>
+<div class="flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-10 h-10 rounded-full border-2 border-outline-variant/30 flex items-center justify-center bg-surface-container-lowest transition-all hover:border-primary hover:bg-primary-container group-active:scale-95">
+<div class="w-2 h-2 rounded-full bg-outline-variant/40 group-hover:bg-primary"></div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant opacity-60 group-hover:opacity-100">Disagree</span>
+</div>
+<div class="flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-8 h-8 rounded-full border-2 border-outline-variant/30 flex items-center justify-center bg-surface-container-lowest transition-all hover:border-primary hover:bg-primary-container group-active:scale-95">
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant/40 group-hover:bg-primary"></div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant opacity-60 group-hover:opacity-100">Neutral</span>
+</div>
+<div class="flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-primary-container/20 flex items-center justify-center transition-all group-active:scale-95">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-primary">Agree</span>
+</div>
+<div class="flex flex-col items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full border-2 border-outline-variant/30 flex items-center justify-center bg-surface-container-lowest transition-all hover:border-primary hover:bg-primary-container group-active:scale-95">
+<div class="w-3 h-3 rounded-full bg-outline-variant/40 group-hover:bg-primary"></div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant opacity-60 group-hover:opacity-100">Strongly Agree</span>
+</div>
+</div>
+</div>
+<div class="w-full flex flex-col md:flex-row items-center justify-center gap-8 pt-12">
+<button class="w-full md:w-auto px-10 py-4 rounded-full border border-outline-variant/20 text-on-surface-variant font-medium text-sm flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                    Previous
+                </button>
+<button class="w-full md:w-auto px-12 py-4 rounded-full primary-gradient text-on-primary font-semibold text-sm flex items-center justify-center gap-2 shadow-lg shadow-teal-900/10 hover:scale-[1.02] transition-transform active:scale-95">
+                    Continue
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full mt-24">
+<div class="bg-surface-container-low p-8 rounded-3xl space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h3 class="text-lg font-semibold text-on-surface">Scientific Foundation</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Based on the widely validated Big Five Factor Model (OCEAN) used by psychologists worldwide.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<h3 class="text-lg font-semibold text-on-surface">Privacy Guaranteed</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Your data is encrypted and used only to personalize your concierge experience.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl space-y-4">
+<div class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h3 class="text-lg font-semibold text-on-surface">Expert Results</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Receive a detailed breakdown of your unique personality traits upon completion.</p>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full z-50 pb-safe bg-slate-50 dark:bg-slate-800/50 shadow-[0_-8px_30px_rgba(0,0,0,0.04)]">
+<div class="flex justify-around items-center w-full px-2 py-3">
+<div class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-200 transition-all ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[11px] font-medium uppercase tracking-widest Inter">Chat</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-200 transition-all ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="text-[11px] font-medium uppercase tracking-widest Inter">Insights</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-teal-700 dark:text-teal-300 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-teal-700 after:rounded-full cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">spa</span>
+<span class="text-[11px] font-medium uppercase tracking-widest Inter">Wellness</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-200 transition-all ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[11px] font-medium uppercase tracking-widest Inter">Profile</span>
+</div>
+</div>
+</nav>
+<div class="fixed left-0 top-0 h-full w-0 overflow-hidden bg-slate-50 dark:bg-slate-950 shadow-2xl shadow-teal-900/5 transition-all duration-300 z-[60]">
+<div class="flex flex-col h-full p-4 w-72">
+<div class="flex items-center gap-4 mb-8 left_align">
+<div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center">
+<img alt="Agent Avatar" data-alt="minimalist 3D robot icon with friendly expression and teal highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs3u4Ow-IZEgNPnQ055hxtosCbvbhsm2SaX1zIVLjNKNieytR-VLFFGe80b6f2dTOz0k-cGFPCxcdWzILl3mPUmR7G6bpUVIW_vDTIYAZ7Q0entu0sHXYTCuHeVIOKu9DH0cEWlp1lDfqLZ8YQR_1PCB7rzBkcd5sHc19W59VLPt3MFBdE4bhmJLOw5T-Mki1G688eulMM0c-WkyJacv5nH-RJvrzAn8i59VvK_DOz94rAQVUH_AnqhvTPzW8Fv9AYsgRKkAySBhwK"/>
+</div>
+<div>
+<h4 class="text-lg font-bold text-teal-800 dark:text-teal-200">Serene Guide</h4>
+<p class="text-xs text-slate-500">Your AI Mentor</p>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-3 p-3 text-slate-600 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-900 hover:translate-x-1 transition-transform duration-200 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">history</span>
+<span class="text-sm font-normal Inter">Chat History</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-teal-100/50 dark:bg-teal-900/30 text-teal-800 dark:text-teal-100 font-semibold rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="text-sm font-normal Inter">Agent Settings</span>
+</div>
+<div class="flex items-center gap-3 p-3 text-slate-600 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-900 hover:translate-x-1 transition-transform duration-200 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">import_contacts</span>
+<span class="text-sm font-normal Inter">Resource Library</span>
+</div>
+</div>
+</div>
+</div>
+</body></html>

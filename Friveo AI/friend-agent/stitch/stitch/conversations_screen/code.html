@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serene Concierge - Conversations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#f1faff",
+                        "surface-container": "#eaefee",
+                        "tertiary-container": "#b4e8fb",
+                        "on-primary-container": "#005d51",
+                        "background": "#f8faf9",
+                        "tertiary-dim": "#24596a",
+                        "error-container": "#fa746f",
+                        "inverse-surface": "#0b0f0f",
+                        "inverse-on-surface": "#9b9d9d",
+                        "on-tertiary-container": "#215667",
+                        "surface-container-high": "#e4e9e8",
+                        "surface-container-highest": "#dde4e3",
+                        "secondary-container": "#cbe7f5",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#a6d9ed",
+                        "surface": "#f8faf9",
+                        "tertiary-fixed": "#b4e8fb",
+                        "surface-tint": "#006b5f",
+                        "tertiary": "#326676",
+                        "primary": "#006b5f",
+                        "on-background": "#2d3433",
+                        "on-error-container": "#6e0a12",
+                        "outline": "#757c7b",
+                        "primary-fixed-dim": "#89e5d4",
+                        "on-secondary": "#f2faff",
+                        "on-primary": "#e3fff7",
+                        "surface-container-low": "#f0f4f3",
+                        "primary-container": "#97f3e2",
+                        "on-surface": "#2d3433",
+                        "inverse-primary": "#a2ffed",
+                        "on-primary-fixed": "#00483f",
+                        "surface-dim": "#d4dbda",
+                        "secondary-dim": "#3d5762",
+                        "on-secondary-fixed": "#29434e",
+                        "on-secondary-container": "#3c5561",
+                        "on-secondary-fixed-variant": "#455f6b",
+                        "secondary-fixed": "#cbe7f5",
+                        "surface-bright": "#f8faf9",
+                        "on-tertiary-fixed": "#034453",
+                        "primary-dim": "#005e53",
+                        "error-dim": "#67040d",
+                        "on-surface-variant": "#596060",
+                        "secondary-fixed-dim": "#bdd9e6",
+                        "primary-fixed": "#97f3e2",
+                        "outline-variant": "#acb3b2",
+                        "on-error": "#fff7f6",
+                        "on-primary-fixed-variant": "#00675b",
+                        "on-tertiary-fixed-variant": "#2c6071",
+                        "error": "#a83836",
+                        "secondary": "#49636f",
+                        "surface-variant": "#dde4e3"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #006b5f 0%, #005e53 100%);
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-header shadow-[0_12px_40px_rgba(0,107,95,0.06)] flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-teal-700 dark:text-teal-400 active:scale-95 transition-transform hover:bg-slate-100/50 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-semibold tracking-tight text-teal-800 dark:text-teal-300">Serene Concierge</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-sm font-medium text-slate-500 hidden md:block">Active Session</span>
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center border-2 border-white">
+<img alt="User Profile" class="w-full h-full object-cover rounded-full" data-alt="Close up portrait of a professional man with a friendly expression in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHA7TmAjMk0YxTZ1rvieD-zZFxB8zNLBygX378hwZjxpmkcT89Zyta8Sd_g9FlYP1guUTenR8OaunaKgWzulaCTaHk4L6LzNkX_7I3aDi77BBdsXMEDYrw0dXAflIiMUZ0isEZdIl1yBMFsPmQZR9B2mPwsDjmnV6m3gCJFDcYfYGXnyNfNb543p92IuNqXlHL2RafqD5VFOh3RFsMZfXo2XYrdxCxAI8qmjgUqp31YRuUaBnfeV7930NeFzfVK_ZLhwMUmHRqYIhX"/>
+</div>
+</div>
+</header>
+<div class="flex h-screen pt-16">
+<!-- NavigationDrawer (Sidebar Desktop) -->
+<aside class="hidden md:flex h-full w-80 flex-col pt-8 pb-4 bg-slate-50 border-r-0">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl signature-gradient flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+</div>
+<div>
+<p class="text-teal-800 font-bold leading-tight">Your Concierge</p>
+<p class="text-xs text-teal-600 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-teal-500 animate-pulse"></span>
+                        Online
+                    </p>
+</div>
+</div>
+<nav class="flex-1 space-y-1 overflow-y-auto scrollbar-hide px-4">
+<a class="flex items-center px-4 py-3 bg-teal-50 text-teal-700 font-medium rounded-lg mx-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="chat">chat</span>
+                    All Chats
+                </a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 rounded-lg mx-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="work">work</span>
+                    Work
+                </a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 rounded-lg mx-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="person">person</span>
+                    Personal
+                </a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 rounded-lg mx-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="archive">archive</span>
+                    Archived
+                </a>
+</nav>
+<div class="px-6 mt-auto">
+<div class="p-4 bg-white/50 rounded-2xl border border-teal-100/50">
+<p class="text-xs font-bold text-teal-800 uppercase tracking-widest mb-2">Usage</p>
+<div class="h-1.5 w-full bg-slate-200 rounded-full overflow-hidden">
+<div class="h-full bg-teal-600 w-3/4"></div>
+</div>
+<p class="text-[10px] text-slate-500 mt-2">v1.0 • 75% Capacity</p>
+</div>
+</div>
+</aside>
+<!-- Main Content Area (Conversations List) -->
+<main class="flex-1 bg-surface overflow-y-auto scrollbar-hide pb-24 md:pb-8">
+<div class="max-w-4xl mx-auto px-6 pt-8">
+<!-- Header with New Chat Button -->
+<div class="flex items-end justify-between mb-10">
+<div>
+<h2 class="text-3xl font-bold text-on-surface tracking-tight">Conversations</h2>
+<p class="text-on-surface-variant/70 text-sm mt-1">Pick up where you left off with your agents.</p>
+</div>
+<button class="signature-gradient text-on-primary px-6 py-3 rounded-full font-medium flex items-center gap-2 shadow-lg shadow-teal-900/10 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                        New Chat
+                    </button>
+</div>
+<!-- Chat Grid/List -->
+<div class="grid grid-cols-1 gap-3">
+<!-- Chat Item 1 (Active/Selected) -->
+<div class="group relative bg-surface-container-highest/40 hover:bg-surface-container-highest p-5 rounded-3xl transition-all duration-300 flex items-center gap-4 cursor-pointer">
+<div class="absolute left-2 top-1/2 -translate-y-1/2 w-1 h-8 bg-primary rounded-full"></div>
+<div class="w-14 h-14 rounded-2xl signature-gradient flex items-center justify-center text-on-primary shadow-inner">
+<span class="material-symbols-outlined text-3xl" data-icon="support_agent" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-on-surface truncate">The Mentor</h3>
+<span class="text-[11px] font-medium text-teal-700 bg-teal-100 px-2 py-0.5 rounded-full uppercase">12:45 PM</span>
+</div>
+<p class="text-primary font-medium text-sm mt-0.5">Career Guidance</p>
+<p class="text-on-surface-variant/80 text-sm mt-1 truncate">"Your progress on the quarterly goals is looking solid. Let's discuss the next..."</p>
+</div>
+</div>
+<!-- Chat Item 2 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-high p-5 rounded-3xl transition-all duration-300 flex items-center gap-4 cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-3xl" data-icon="mood" style="font-variation-settings: 'FILL' 1;">mood</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-on-surface truncate">Best Friend</h3>
+<span class="text-[11px] text-on-surface-variant/60 font-medium uppercase">Yesterday</span>
+</div>
+<p class="text-secondary-dim font-medium text-sm mt-0.5">Casual Chat</p>
+<p class="text-on-surface-variant/80 text-sm mt-1 truncate">"I saw that movie you mentioned! The soundtrack was absolutely incredible."</p>
+</div>
+</div>
+<!-- Chat Item 3 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-high p-5 rounded-3xl transition-all duration-300 flex items-center gap-4 cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined text-3xl" data-icon="fitness_center" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-on-surface truncate">Wellness Coach</h3>
+<span class="text-[11px] text-on-surface-variant/60 font-medium uppercase">Tuesday</span>
+</div>
+<p class="text-tertiary font-medium text-sm mt-0.5">Health &amp; Fitness</p>
+<p class="text-on-surface-variant/80 text-sm mt-1 truncate">"Don't forget to hydrate today. You have a long run scheduled for tomorrow morning."</p>
+</div>
+</div>
+<!-- Chat Item 4 -->
+<div class="group bg-surface-container-low hover:bg-surface-container-high p-5 rounded-3xl transition-all duration-300 flex items-center gap-4 cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-slate-200 flex items-center justify-center text-slate-600">
+<span class="material-symbols-outlined text-3xl" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-on-surface truncate">Creative Spark</h3>
+<span class="text-[11px] text-on-surface-variant/60 font-medium uppercase">Oct 12</span>
+</div>
+<p class="text-on-surface-variant/70 font-medium text-sm mt-0.5">Idea Generation</p>
+<p class="text-on-surface-variant/80 text-sm mt-1 truncate">"Here are 5 potential titles for your new blog post about architectural minimalism."</p>
+</div>
+</div>
+</div>
+<!-- Bento Style Insight Card -->
+<div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-primary-container/30 p-8 rounded-[2rem] flex flex-col justify-between min-h-[240px]">
+<div>
+<span class="bg-primary text-on-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Weekly Recap</span>
+<h4 class="text-2xl font-bold text-on-primary-container mt-4 leading-tight">You’ve stayed consistent with your wellness goals.</h4>
+</div>
+<p class="text-on-primary-container/70 text-sm">34 messages exchanged with Wellness Coach this week.</p>
+</div>
+<div class="relative overflow-hidden rounded-[2rem] min-h-[240px] group">
+<img alt="Modern quiet office" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist workspace with clean white desk, a small plant, and soft morning light through a large window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmm1aAorJjxoNXuhGZ_WXLDT0xGAd3Ty2fiZT2tlNH6Qy1Vkx5HprP-w9M__-VN4qsBl3v6yB8GTz940w622ri2h_ffeGZ9U-2BHk9QgkL8D1X51R5K0GNzpv74e6pSUS3NDWa-xWfyt3TbBHXv418UqOp5df7yR0HxZm_NWWKkMcfcc5jRGpNZ8RjUzV1ji23TUv8Vt88ZYOkA3JvzpFK6SYhmgMtukTsDLYdi532hs28XOADxIaBIFs5-tOkAR9igo-9LmLNHAVk"/>
+<div class="absolute inset-0 bg-black/20 backdrop-blur-[2px]"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<h4 class="text-xl font-bold text-white leading-tight">Quiet Mode Active</h4>
+<p class="text-white/80 text-sm mt-2">Notifications are silenced until 2:00 PM to help you focus.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 py-3 pb-safe bg-white shadow-[0_-4px_20px_rgba(0,0,0,0.03)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-100 rounded-2xl p-3 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="message" style="font-variation-settings: 'FILL' 1;">message</span>
+<span class="text-[10px] uppercase tracking-widest mt-1">Chats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-teal-600 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span class="text-[10px] uppercase tracking-widest mt-1">Calls</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-teal-600 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="contacts">contacts</span>
+<span class="text-[10px] uppercase tracking-widest mt-1">People</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-teal-600 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] uppercase tracking-widest mt-1">Config</span>
+</a>
+</nav>
+<!-- Contextual FAB (Mobile Only) -->
+<button class="md:hidden fixed bottom-24 right-6 w-14 h-14 signature-gradient text-on-primary rounded-2xl shadow-xl flex items-center justify-center active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+</body></html>
